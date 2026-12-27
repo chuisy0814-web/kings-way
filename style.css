@@ -1,0 +1,28 @@
+@font-face { font-family: Galmuri; src: url(Galmuri11-Bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root { --night: #12142b; --card: #1f2342; --line: #454e8c; --text: #f3ecdb; --dim: #c3c6e2; --gold: #ffd77a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--night); color: var(--text); font: 17px/1.75 "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+h1, h2, h3 { font-family: Galmuri, sans-serif; line-height: 1.4; color: var(--gold); text-wrap: balance; }
+h2 { font-size: 24px; margin: 56px 0 12px; }
+h3 { font-size: 18px; margin: 28px 0 6px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--gold); text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+footer { margin-top: 64px; padding-top: 24px; padding-bottom: 48px; border-top: 2px solid var(--line); color: var(--dim); }
+.hero { min-height: min(86vh, 760px); display: grid; align-content: start; justify-items: center; padding: 9vh 20px 40px; text-align: center; background: linear-gradient(#12142b00 72%, var(--night)), url(img/title.webp) center 72% / cover; image-rendering: pixelated; }
+.hero h1 { margin: 0; }
+.hero img { width: min(336px, 78vw); height: auto; image-rendering: pixelated; }
+.hero p { max-width: 24em; margin: 18px 0 0; padding: 8px 18px; font-size: 19px; background: #12142bd9; text-wrap: balance; }
+.islands { list-style: none; margin: 20px 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px 12px; }
+.islands li { margin: 0; text-align: center; line-height: 1.45; }
+.islands img { display: block; height: 104px; width: 100%; object-fit: contain; object-position: bottom; margin-bottom: 8px; image-rendering: pixelated; }
+.islands span { display: block; color: var(--dim); font-size: 15px; }
+.short { background: var(--card); border: 2px solid var(--line); padding: 18px 20px 6px; margin: 20px 0; }
+.top { padding-top: 40px; }
+.top h1 { font-size: 28px; margin: 20px 0 4px; }
+code { font: inherit; color: var(--gold); }
+.date { color: var(--dim); }
+@media (max-width: 560px) { .islands { grid-template-columns: repeat(2, 1fr); } }
